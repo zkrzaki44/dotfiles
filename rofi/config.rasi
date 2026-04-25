@@ -1,0 +1,11 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    icon-theme: "Papirus";
+    display-drun: "";
+    drun-display-format: "{name}";
+    font: "JetBrainsMono Nerd Font Bold 13";
+        hover-select: true;
+}
+
+@theme "~/.config/rofi/theme.rasi"

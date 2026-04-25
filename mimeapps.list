@@ -1,0 +1,27 @@
+[Default Applications]
+application/octet-stream=chromium.desktop
+text/css=chromium.desktop
+image/jpeg=imv.desktop
+image/png=imv.desktop
+image/gif=imv.desktop
+image/webp=imv.desktop
+image/bmp=imv.desktop
+image/tiff=imv.desktop
+video/mp4=mpv.desktop
+video/mkv=mpv.desktop
+video/webm=mpv.desktop
+video/x-matroska=mpv.desktop
+video/avi=mpv.desktop
+application/pdf=org.pwmt.zathura.desktop
+text/html=brave-browser.desktop
+x-scheme-handler/http=brave-browser.desktop
+x-scheme-handler/https=brave-browser.desktop
+x-scheme-handler/about=brave-browser.desktop
+x-scheme-handler/unknown=brave-browser.desktop
+text/plain=chromium.desktop
+
+[Added Associations]
+application/octet-stream=chromium.desktop;
+text/css=chromium.desktop;
+text/html=chromium.desktop;code.desktop;
+text/plain=chromium.desktop;

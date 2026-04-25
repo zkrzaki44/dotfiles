@@ -1,0 +1,61 @@
+@import "colors.css";
+
+* {
+    font-family: "Vazirmatn", "JetBrainsMono Nerd Font";
+    font-size: 14px;
+    font-weight: 900;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: #ffffff;
+    margin: 0px 0px;
+}
+
+#clock, #battery, #cpu, #memory, #network, #pulseaudio, #mpris, #tray {
+    background: rgba(15, 15, 15, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 0px 4px;
+    margin: 0 4px;
+}
+
+#workspaces {
+    background: rgba(15, 15, 15, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 0 4px;
+    margin: 0 4px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    padding: 0 4px;
+}
+
+#workspaces button.active {
+    color: @color15;
+}
+
+#mpris.playing { color: @color3; }
+#mpris.paused { color: @color2; }
+
+#clock { color: @color4; }
+#pulseaudio { color: @color5; }
+#network { color: @color2; }
+#battery { color: @color6; }
+#memory { color: @color3; }
+#cpu { color: @color3; }
+
+#tray {
+    padding: 2px 8px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}

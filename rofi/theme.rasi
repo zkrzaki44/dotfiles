@@ -1,0 +1,83 @@
+* {
+    bg: rgba(0, 0, 0, 0);
+    bg-alt: rgba(255, 255, 255, 0.05);
+    fg: #cdd6f4;
+    fg-alt: rgba(205, 214, 244, 0.5);
+    accent: #89b4fa;
+    border-color: rgba(255, 255, 255, 0.12);
+    font: "JetBrainsMono Nerd Font Bold 13";
+}
+
+window {
+    transparency: "real";
+    background-color: rgba(10, 10, 20, 0.65);
+    border: 1px solid;
+    border-color: @border-color;
+    border-radius: 16px;
+    width: 480px;
+    padding: 20px;
+}
+
+mainbox {
+    background-color: transparent;
+    spacing: 10px;
+}
+
+inputbar {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid;
+    border-color: @border-color;
+    border-radius: 10px;
+    padding: 10px 14px;
+    children: [prompt, entry];
+}
+
+prompt {
+    background-color: transparent;
+    text-color: @accent;
+    padding: 0 8px 0 0;
+}
+
+entry {
+    background-color: transparent;
+    text-color: @fg;
+    placeholder: "Search...";
+    placeholder-color: @fg-alt;
+}
+
+listview {
+    background-color: transparent;
+    lines: 8;
+    columns: 1;
+    spacing: 4px;
+    scrollbar: false;
+}
+
+element {
+    background-color: transparent;
+    border-radius: 8px;
+    padding: 8px 12px;
+    spacing: 10px;
+    children: [element-icon, element-text];
+}
+
+element selected {
+    background-color: rgba(137, 180, 250, 0.2);
+    border: 1px solid;
+    border-color: rgba(137, 180, 250, 0.35);
+}
+
+element-icon {
+    size: 24px;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: @fg;
+    vertical-align: 0.5;
+}
+
+element selected .element-text {
+    text-color: @accent;
+}
